@@ -11,6 +11,8 @@
 
 **Rather skip GitHub Pages?** The same kind of site works with [Docsify-This](https://docsify-this.net), straight from your Markdown files in any public repo – start from its [Guide Site template](https://github.com/hibbitts-design/docsify-this-guide-site). Choose this kit when you want your own web address and full control of styling; a site started with Docsify-This moves to it as it is.
 
+**Want your own sections first?** The [Docsify Guide and Course Jumpstart](https://docsify-jumpstart.hibbittsdesign.org/) lays out a new guide or textbook with your own title, sections and pages, shows it live as you go, and downloads it as this kit, with your pages in its `docs/` folder.
+
 Docsify sites draw their pages in the browser, with page addresses after a `#`, so search engines like Google, Bing, or DuckDuckGo index little more than the home page.
 
 📸 Docsify Open Publishing Screenshots
