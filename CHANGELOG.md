@@ -1,7 +1,7 @@
 # Changelog
 
 ## [v2.2.0](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.2.0)
-### XX/XX/2026
+### 11/29/2026
 
 **New:**
 * Example guide: the sample pages are now a guide, Open Education Essentials (as in Grav Open Publishing Space), with a cover and a card for each section on its home page, a folder per section and collapsible section groups in the sidebar
