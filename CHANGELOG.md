@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.2.2](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.2.2)
+### XX/XX/2026
+
+**Improved:**
+* README: four screenshots of the kit in light and dark, in a new screenshots folder
+
 ## [v2.2.1](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.2.1)
 ### 11/30/2026
 
