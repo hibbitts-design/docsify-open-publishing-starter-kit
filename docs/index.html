@@ -274,31 +274,22 @@
             var htmlElement = document.createElement('div');
             htmlElement.innerHTML = html;
 
-            /* JS to change Embedly cards to light or dark theme based on system setting when using the light + dark theme (uncomment to use) */
-            /*
-            const embeds = Array.from(htmlElement.querySelectorAll('.embedly-card'))
-            if (!(embeds.length === 0)) {
-               if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)  {
-                  // dark mode
-                  // console.log("dark");
-                  embeds.forEach(embed => {
-                    embed.setAttribute('data-card-theme', 'dark');
-                  });
-                  } else {
-                  // light mode
-                  // console.log("light");
-                  embeds.forEach(embed => {
-                    embed.setAttribute('data-card-theme', 'light');
-                  });
-              }
-              window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
-                // console.log(`changed to ${e.matches ? "dark" : "light"} mode`);
-                // console.log(e.matches);            
-                document.location.reload();
+            // Embedly cards follow the page: dark when the page is dark (see isDarkMode above), light otherwise
+            const embeds = Array.from(htmlElement.querySelectorAll('.embedly-card'));
+            if (embeds.length) {
+              embeds.forEach(function (embed) {
+                embed.setAttribute('data-card-theme', isDarkMode() ? 'dark' : 'light');
               });
-
+              // With Core Dark following the device (media="(prefers-color-scheme: dark)"), a card that's already drawn
+              // can't change, so the page reloads when the device switches between light and dark. Set up once, only then
+              const darkSheet = document.querySelector('link[href*="core-dark"]');
+              if (!window.embedlyFollowsDevice && darkSheet && !darkSheet.disabled && darkSheet.media && window.matchMedia) {
+                window.embedlyFollowsDevice = true;
+                window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () {
+                  document.location.reload();
+                });
+              }
             }
-            */
 
             next(htmlElement.innerHTML);
 
