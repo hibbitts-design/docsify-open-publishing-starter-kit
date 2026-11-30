@@ -17,8 +17,10 @@ Docsify sites draw their pages in the browser, with page addresses after a `#`, 
 
 📸 Docsify Open Publishing Screenshots
 ---
-![ Docsify Open Publishing Starter Kit](https://raw.githubusercontent.com/paulhibbitts/github-repo-images/master/smartmockups_lzlzt08w.png)
-_Figure 1. The original version of the Docsify Open Publishing Starter Kit, before its example guide. Explore a demo at [hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/)_
+<a href="screenshots/screenshot.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-dark.webp"><img alt="Open Education Essentials guide home with its cover, the guide's details, a Start Reading button and section cards" src="screenshots/screenshot.webp" width="49%"></picture></a> <a href="screenshots/screenshot-2.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-2-dark.webp"><img alt="Section overview with Learning Objectives, and the guide's sections and search in the sidebar" src="screenshots/screenshot-2.webp" width="49%"></picture></a><br>
+<a href="screenshots/screenshot-3.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-3-dark.webp"><img alt="Reading page with an Open Educational Resource callout, headings and a table of the 5Rs" src="screenshots/screenshot-3.webp" width="49%"></picture></a> <a href="screenshots/screenshot-4.webp"><picture><source media="(prefers-color-scheme: dark)" srcset="screenshots/screenshot-4-dark.webp"><img alt="Reading page with a table of the six Creative Commons licenses and the license icons" src="screenshots/screenshot-4.webp" width="49%"></picture></a>
+
+_Docsify Open Publishing Starter Kit – the guide home and a section overview (top), and two reading pages (bottom). Explore a demo at [hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/)_
 
 📚 The Example Guide
 ---
