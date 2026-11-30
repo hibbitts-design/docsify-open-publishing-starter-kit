@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.2.1](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.2.1)
+### 11/30/2026
+
+**Improved:**
+* Embedly cards follow the site's light or dark setting (Light, Auto or Dark), instead of always showing light
+
 ## [v2.2.0](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.2.0)
 ### 11/29/2026
 
