@@ -1,7 +1,7 @@
 # Changelog
 
 ## [v2.3.1](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.1)
-### XX/XX/2026
+### 12/01/2026
 
 **Bugfix:**
 * Headings that are links, such as card titles, no longer have an empty link in front of them for keyboard and screen reader users
