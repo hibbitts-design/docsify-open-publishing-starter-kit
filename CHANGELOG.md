@@ -4,7 +4,7 @@
 ### 12/01/2026
 
 **New:**
-* `announcement-card` style: add it to an announcement (`class="announcement announcement-card"`) for a calm card with light-label headings and rounded date pills; plain announcements look as before
+* `announcement-card` style: add it to an announcement (`class="announcement announcement-card"`) for a calm, evenly spaced card with light-label headings and rounded date pills; plain announcements look as before
 
 ## [v2.2.2](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.2.2)
 ### 11/30/2026
