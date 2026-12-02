@@ -506,6 +506,15 @@
 
   <!-- Embedly JS -->
   <script src="https://cdn.embedly.com/widgets/platform.js"></script>
+  <!-- Embedly draws each preview card as a frame without a title, so screen readers would announce just "frame":
+       each one gets a title once it is drawn -->
+  <script>
+    if (window.embedly) {
+      embedly('on', 'card.rendered', function (iframe) {
+        if (!iframe.title) iframe.title = 'Link preview';
+      });
+    }
+  </script>
 
   <!-- Additional Languages for Prismjs -->
   <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-bash.min.js"></script>
