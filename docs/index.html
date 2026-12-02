@@ -47,13 +47,13 @@
 <body class="sidebar-chevron-right sidebar-toggle-kebab">
   <div id="app"></div>
   <script>
-    // Enter the URL of your own GitHub Repository in between the two quotes below
+    // Enter the URL of your own GitHub or Codeberg repository in between the two quotes below
     var gitLinkRepoURL = '';
 
     // Choose where the Edit this Page link appears, either 'top' or 'bottom'
     var editThisPageLinkPosition = 'bottom';
 
-    // Customize the text for your Edit this Page on GitHub link between the two quotes below
+    // Customize the text for your Edit this Page link between the two quotes below
     // Put the link text in [ ] and use \n to start a new line, such as ---\n for a horizontal rule or <br />\n for extra space
     var editThisPageLinkText = 'Edit this Page';
 
@@ -301,7 +301,15 @@
                 .replace('raw.githubusercontent.com', 'github.com')
                 .replace(/\/master/, '/blob/master')
             } else {
-              url = gitLinkRepoURL + '/blob/main/docs/' + vm.route.file
+              // The page's file in the repository, as Docsify-This's edit-link does it for GitHub and Codeberg:
+              // GitHub (or github.dev): https://github.com/owner/repo/blob/main/docs/page.md
+              // Codeberg: https://codeberg.org/owner/repo/src/branch/main/docs/page.md
+              var repoURL = gitLinkRepoURL.replace(/\/+$/, ''); // no trailing /
+              if (repoURL.includes('codeberg.org')) {
+                url = repoURL + '/src/branch/main/docs/' + vm.route.file
+              } else {
+                url = repoURL + '/blob/main/docs/' + vm.route.file
+              }
             }
             // Each line of editThisPageLinkText becomes its own paragraph, and the text in [ ] becomes the link
             // If there are no [ ], the last line becomes the link
