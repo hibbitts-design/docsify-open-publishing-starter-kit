@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.2](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.2)
+### 12/02/2026
+
+**Bugfix:**
+* The Edit this Page link works for Codeberg repositories too
+
 ## [v2.3.1](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.1)
 ### 12/01/2026
 
