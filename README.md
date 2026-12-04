@@ -311,7 +311,7 @@ When the Docsify v5 theme is enabled, to style Blockquotes similarly to the defa
   </ul>
 
   <p>
-    <a href="https://canvas.sfu.ca/courses/44038/quizzes/166553" class="button primary">
+    <a href="https://canvas.sfu.ca/courses/3703/quizzes/10787" class="button primary">
       Required Reading Quiz due Jun 4th
     </a>
   </p>
@@ -351,25 +351,25 @@ When the Docsify v5 theme is enabled, to style Blockquotes similarly to the defa
 `button`  
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ':class=button')
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ':class=button')
 ```
 
 `button-rounded`  
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ':class=button-rounded')
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ':class=button-rounded')
 ```
 
 `button-secondary`  
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ':class=button-secondary')
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ':class=button-secondary')
 ```
 
 `button-rounded-secondary`  
 
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ':class=button-rounded-secondary')
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ':class=button-rounded-secondary')
 ```
 
 `card`
@@ -700,7 +700,7 @@ CSS:
 
 Markdown:  
 ```markdown
-[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/44038/quizzes/166553 ':class=mybutton')
+[Required Reading Quiz due Jun 4th](https://canvas.sfu.ca/courses/3703/quizzes/10787 ':class=mybutton')
 ```
 
 Docsify theme settings can also be configured, as seen in the examples provided in the default `custom.css` file.
