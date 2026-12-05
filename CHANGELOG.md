@@ -7,6 +7,7 @@
 * Preview cards have a title for screen readers
 * Links inside callouts are a little darker in light mode, so they meet WCAG AA contrast
 * The README names the Docsify Site Starter, and its Canvas quiz examples point to the current course
+* Banner images don't zoom when clicked
 
 ## [v2.3.2](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.2)
 ### 12/02/2026
