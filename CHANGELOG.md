@@ -1,7 +1,7 @@
 # Changelog
 
 ## [v2.3.4](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.4)
-### XX/XX/2026
+### 12/05/2026
 
 **Improved:**
 * Banner images don't zoom when clicked
