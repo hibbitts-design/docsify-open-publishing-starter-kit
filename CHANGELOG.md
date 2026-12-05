@@ -6,6 +6,7 @@
 **Improved:**
 * Preview cards have a title for screen readers
 * Links inside callouts are a little darker in light mode, so they meet WCAG AA contrast
+* The README names the Docsify Site Starter, and its Canvas quiz examples point to the current course
 
 ## [v2.3.2](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.2)
 ### 12/02/2026
@@ -160,7 +161,7 @@
 * Version-lock Font Awesome CSS assets
 * Minor refresh of Sidebar UI
 
-## [v1.3.5](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v1.3.45)
+## [v1.3.5](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v1.3.5)
 ### 11/26/2025
 
 **New:**
