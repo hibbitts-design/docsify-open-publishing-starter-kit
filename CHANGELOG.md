@@ -1,7 +1,7 @@
 # Changelog
 
 ## [v2.3.3](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.3)
-### XX/XX/2026
+### 12/05/2026
 
 **Improved:**
 * Preview cards have a title for screen readers
