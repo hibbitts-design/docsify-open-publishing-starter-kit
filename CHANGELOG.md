@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.5](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.5)
+### XX/XX/2026
+
+**Improved:**
+* Buttons have white text in dark mode too, so they meet WCAG AA contrast
+
 ## [v2.3.4](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.4)
 ### 12/05/2026
 
