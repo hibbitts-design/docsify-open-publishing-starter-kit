@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.6](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.6)
+### XX/XX/2026
+
+**Improved:**
+* An icon inside a heading link keeps the text colour like the other icons
+
 ## [v2.3.5](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.5)
 ### 12/07/2026
 
