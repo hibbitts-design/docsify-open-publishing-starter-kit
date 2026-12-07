@@ -224,6 +224,11 @@ Please note a page must have a series of Headings (#, ##, ###) for the Table of 
 3. Locate the line `name: 'Open Education Essentials',` and change the text between the quotes to be displayed as the site name at the top of the Docsify Sidebar
 4. Save the `index.html` file and reload site.
 
+🧭 AI Use of Your Pages
+---
+
+Your pages' Markdown files are public at your site's address. To point AI tools to them, add an `llms.txt` file to the `docs` folder; to ask AI crawlers not to use your pages, add a `robots.txt` file there instead. Either takes effect once your site has its own domain, as AI tools look for them only at its top level. The [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) can make either one when you start a new site.
+
 📚 Docsify and Markdown Resources
 ---
 **Docsify**  
