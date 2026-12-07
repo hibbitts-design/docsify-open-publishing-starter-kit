@@ -994,6 +994,12 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
   display: none;
 }
 
+/* An icon inside a heading link (such as the calendar before each week in a Schedule) keeps the text colour, like the
+   icons beside links elsewhere, while the heading's words stay the link colour */
+.markdown-section :is(h1, h2, h3, h4, h5, h6) > a:not(.anchor) > :is(.fas, .far, .fab) {
+  color: var(--color-text);
+}
+
 /* Guide and course card lists – used on their own, as in <div class="card-list-guides">, like any card-list
    card-list-guides: a Guides page's list of guides; card-list-courses: a Courses page's list of courses (the same
    layout for now, with its own name so guides and courses can be styled apart later); card-list-sections: a guide
