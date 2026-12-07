@@ -30,12 +30,10 @@ If you want to ensure that adaptations are always shared under the same terms, *
 
 ## Applying a License
 
-To apply a license to your reader, add the license name and URL to the reader home page frontmatter:
+To show your license at the bottom of every page, put a line like this in `_footer.md`:
 
-```yaml
-license: CC BY 4.0
-license_url: https://creativecommons.org/licenses/by/4.0/
-attribution_text: 'This work by Jane Smith is licensed under CC BY 4.0.'
+```
+This work by Your Name is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 ```
 
-Turn on **Show OER Attribution Block** in the reader home page's **Attribution** tab to display this at the bottom of every page.
+Then change `var footer = false;` to `var footer = true;` in `index.html`. The footer is read from each page's own folder, so copy `_footer.md` into every section's folder too.
