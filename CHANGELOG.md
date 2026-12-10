@@ -9,6 +9,9 @@
 **Improved:**
 * An icon inside a heading link keeps the text colour like the other icons
 
+**Bugfix:**
+* The Warning callout shows its icon again, which Docsify 5.1.0 left blank
+
 ## [v2.3.5](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.5)
 ### 12/07/2026
 
