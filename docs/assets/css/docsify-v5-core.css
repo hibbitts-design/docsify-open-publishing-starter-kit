@@ -1494,3 +1494,9 @@ body:has(.markdown-section > style) .app-nav li:has(> a.site-title) {
     text-decoration: none;
   }
 }
+
+/* Warning callout icon: Docsify 5.1.0 writes the icon's colour as fill="#a16207", and a bare # ends a data: image
+   early, so the icon is blank. This is Docsify 5.0.0's icon, with the # written as %23. Remove once Docsify fixes it. */
+.callout.warning {
+  --callout-charm-bg: #fcd34d center no-repeat url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="%23a16207" viewBox="0 0 16 16"><path d="M10 14c0 1.1-.9 2-2 2s-2-.9-2-2 .9-2 2-2 2 .9 2 2M10 1.6c0-.4-.2-.7-.4-.9C9.2.3 8.6 0 8 0S6.8.2 6.5.6c-.3.3-.5.6-.5 1v.3l.8 7.7c.1.3.2.5.4.6.2.2.5.3.8.3s.6-.1.8-.2c.2-.2.3-.4.4-.7l.8-7.7z"/></svg>');
+}
