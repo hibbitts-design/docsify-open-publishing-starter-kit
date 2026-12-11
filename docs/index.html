@@ -57,6 +57,9 @@
     // Put the link text in [ ] and use \n to start a new line, such as ---\n for a horizontal rule or <br />\n for extra space
     var editThisPageLinkText = 'Edit this Page';
 
+    // What the Edit this Page link opens: 'edit' (the page's file, ready to edit) or 'markdown' (its plain text)
+    var editThisPageLinkTo = 'edit';
+
     // Set standalone to true to permanently hide the Sidebar and Navbar
     var standalone = false;
 
@@ -305,10 +308,21 @@
               // GitHub (or github.dev): https://github.com/owner/repo/blob/main/docs/page.md
               // Codeberg: https://codeberg.org/owner/repo/src/branch/main/docs/page.md
               var repoURL = gitLinkRepoURL.replace(/\/+$/, ''); // no trailing /
-              if (repoURL.includes('codeberg.org')) {
+              var isCodeberg = repoURL.includes('codeberg.org');
+              if (isCodeberg) {
                 url = repoURL + '/src/branch/main/docs/' + vm.route.file
               } else {
                 url = repoURL + '/blob/main/docs/' + vm.route.file
+              }
+              // The page's Markdown as plain text, such as https://raw.githubusercontent.com/owner/repo/main/docs/page.md
+              if (editThisPageLinkTo === 'markdown') {
+                if (isCodeberg) {
+                  url = repoURL + '/raw/branch/main/docs/' + vm.route.file
+                } else {
+                  var rawURL = repoURL.replace('https://github.com/', 'https://raw.githubusercontent.com/')
+                  rawURL = rawURL.replace('https://github.dev/', 'https://raw.githubusercontent.com/')
+                  url = rawURL + '/main/docs/' + vm.route.file
+                }
               }
             }
             // Each line of editThisPageLinkText becomes its own paragraph, and the text in [ ] becomes the link

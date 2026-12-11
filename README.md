@@ -126,6 +126,8 @@ Do you use GitLab? You can also use Docsify with [GitLab Pages](https://docsify.
 
 To remove the “Edit this Page” link on your Docsify site, restore the value of `gitLinkRepoURL` to `''`.
 
+To link each page to its Markdown instead, shown as plain text in the browser, change `var editThisPageLinkTo = 'edit';` to `'markdown'` and the link's text in `editThisPageLinkText`, such as to `'This page as Markdown (.md)'`. Enter your repository's URL as your browser shows it, starting with `https://github.com/` or `https://codeberg.org/`. After a page changes, GitHub can take a few minutes to show its latest Markdown.
+
 💻 Locally Editing Your Docsify Site Pages
 ---  
 
