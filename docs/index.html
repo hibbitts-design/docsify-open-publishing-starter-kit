@@ -268,6 +268,34 @@
             });
           });
 
+          // Embedly preview cards (class="embedly-card"): Embedly's script loads only on pages with a card, as in Docsify-This
+          hook.doneEach(function () {
+            if (!document.querySelector('.markdown-section .embedly-card')) {
+              return;
+            }
+            var embedlyScript = document.getElementById('embedly-script');
+            if (embedlyScript) {
+              // already added: draw this page's cards now, or once the script has loaded
+              if (window.embedly) {
+                window.embedly.look();
+              } else {
+                embedlyScript.addEventListener('load', function () { window.embedly.look(); }, { once: true });
+              }
+              return;
+            }
+            embedlyScript = document.createElement('script');
+            embedlyScript.id = 'embedly-script';
+            embedlyScript.src = 'https://cdn.embedly.com/widgets/platform.js';
+            embedlyScript.onload = function () {
+              // each card is a frame without a title, so screen readers would announce just "frame": it gets one once drawn
+              window.embedly('on', 'card.rendered', function (iframe) {
+                if (!iframe.title) iframe.title = 'Link preview';
+              });
+              window.embedly.look();
+            };
+            document.head.appendChild(embedlyScript);
+          });
+
           hook.afterEach(function (html, next) {
             // Invoked each time after the Markdown file is parsed.
             // beforeEach and afterEach support asynchronous。
@@ -515,18 +543,6 @@
     if (getURLParameterByName('toc') || ToC) {
       document.write('<link rel="stylesheet" type="text/css" href="assets/css/toc.css" />');
       document.write('<script src="assets/js/toc.js"><\/script>');
-    }
-  </script>
-
-  <!-- Embedly JS -->
-  <script src="https://cdn.embedly.com/widgets/platform.js"></script>
-  <!-- Embedly draws each preview card as a frame without a title, so screen readers would announce just "frame":
-       each one gets a title once it is drawn -->
-  <script>
-    if (window.embedly) {
-      embedly('on', 'card.rendered', function (iframe) {
-        if (!iframe.title) iframe.title = 'Link preview';
-      });
     }
   </script>
 
