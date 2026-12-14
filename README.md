@@ -128,6 +128,8 @@ To remove the “Edit this Page” link on your Docsify site, restore the value 
 
 To link each page to its Markdown instead, shown as plain text in the browser, change `var editThisPageLinkTo = 'edit';` to `'markdown'` and the link's text in `editThisPageLinkText`, such as to `'This page as Markdown (.md)'`. Enter your repository's URL as your browser shows it, starting with `https://github.com/` or `https://codeberg.org/`. After a page changes, GitHub can take a few minutes to show its latest Markdown.
 
+To have one link to your repository itself on every page instead, such as for authors to get to its files, change `var editThisPageLinkTo = 'edit';` to `'repo'` and the link's text in `editThisPageLinkText`, such as to 'Guide files on GitHub'. The link shows a folder (📁) in place of the memo (📝).
+
 💻 Locally Editing Your Docsify Site Pages
 ---  
 

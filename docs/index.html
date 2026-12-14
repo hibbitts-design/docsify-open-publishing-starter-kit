@@ -57,7 +57,8 @@
     // Put the link text in [ ] and use \n to start a new line, such as ---\n for a horizontal rule or <br />\n for extra space
     var editThisPageLinkText = 'Edit this Page';
 
-    // What the Edit this Page link opens: 'edit' (the page's file, ready to edit) or 'markdown' (its plain text)
+    // What the Edit this Page link opens: 'edit' (the page's file, ready to edit), 'markdown' (its plain text)
+    // or 'repo' (the repository itself, with a folder emoji, such as for a course's own link to its files)
     var editThisPageLinkTo = 'edit';
 
     // Set standalone to true to permanently hide the Sidebar and Navbar
@@ -352,6 +353,10 @@
                   url = rawURL + '/main/docs/' + vm.route.file
                 }
               }
+              // The repository itself, such as https://github.com/owner/repo
+              if (editThisPageLinkTo === 'repo') {
+                url = repoURL
+              }
             }
             // Each line of editThisPageLinkText becomes its own paragraph, and the text in [ ] becomes the link
             // If there are no [ ], the last line becomes the link
@@ -364,6 +369,10 @@
                 return '[:memo:' + linkText + '](' + url + ' ":class=edit-link")';
               });
             }).join('\n\n') + '\n'
+            // A folder for the repository link, in place of the memo
+            if (editThisPageLinkTo === 'repo') {
+              editHtml = editHtml.replace(/:memo:/g, ':file_folder:')
+            }
 
             if ((!(getURLParameterByName('hidegitlink'))) && (!!gitLinkRepoURL)) {
               if (editThisPageLinkPosition === 'top') {
