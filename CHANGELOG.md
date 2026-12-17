@@ -4,7 +4,7 @@
 ### XX/XX/2026
 
 **New:**
-* Card titles can show in the heading colour, underlined only while the card is hovered (`card-titles-plain`, added to a card list)
+* Card titles can show in the heading colour, underlined, with a theme-coloured border, only while the card is hovered or focused (`card-titles-plain`, added to a card list)
 
 ## [v2.3.10](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.10)
 ### 12/16/2026
