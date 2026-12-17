@@ -1,7 +1,7 @@
 # Changelog
 
 ## [v2.3.13](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.13)
-### XX/XX/2026
+### 12/17/2026
 
 **Improved:**
 * A card list has the same space below it as between its cards, giving a heading after it room
