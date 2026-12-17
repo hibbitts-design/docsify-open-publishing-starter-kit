@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.12](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.12)
+### XX/XX/2026
+
+**Improved:**
+* Every card that is a link shows a theme-coloured border while hovered or focused, as plain-title cards already did
+
 ## [v2.3.11](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.11)
 ### 12/17/2026
 
