@@ -502,6 +502,48 @@ When the Docsify v5 theme is enabled, to style Blockquotes similarly to the defa
 </div>
 ```
 
+`card-titles-plain` (add to any card list to show each title in the text colour, underlined only on hover – the whole card stays one link)
+
+```html
+<div class="card-list card-titles-plain">
+ <div class="card">
+
+ ## [Getting Started](#)
+
+ Set up your first site in a few minutes.
+
+ </div>
+ <div class="card">
+
+ ## [Guides](#)
+
+ Publish your site and update it later.
+
+ </div>
+</div>
+```
+
+`card-icons-above` (add to any card list to put each title's icon on its own line above the title, a little larger – without it, the icon sits beside the title)
+
+```html
+<div class="card-list card-icons-above">
+ <div class="card">
+
+ ## [:fas fa-rocket: Getting Started](#)
+
+ Set up your first site in a few minutes.
+
+ </div>
+ <div class="card">
+
+ ## [:fas fa-book: Guides](#)
+
+ Publish your site and update it later.
+
+ </div>
+</div>
+```
+
 `card-rounded`
 
 ```html
