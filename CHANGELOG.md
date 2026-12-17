@@ -1,5 +1,13 @@
 # Changelog
 
+## [v2.3.14](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.14)
+### 12/18/2026
+
+**Improved:**
+* A card's icon sits on its own line above the title, so a long title never wraps under it, and card titles wrap between words, not mid-word
+* Card icons are a little larger than the title, in the theme colour, and line up with its left edge; a title on two lines has tighter line spacing
+* A card's icon can go at the start of its title link, and a heading that is only a link no longer leaves an empty link for keyboard and screen reader users
+
 ## [v2.3.13](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.13)
 ### 12/17/2026
 
