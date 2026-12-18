@@ -1,7 +1,7 @@
 # Changelog
 
 ## [v2.3.16](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.16)
-### XX/XX/2026
+### 12/18/2026
 
 **Bugfix:**
 * With a cover page, the navbar shows at the top of the home page's content once the cover is scrolled past
