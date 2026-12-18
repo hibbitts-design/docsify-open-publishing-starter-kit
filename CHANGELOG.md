@@ -6,6 +6,7 @@
 **Improved:**
 * The home page has an About This Guide section after the Start Reading link
 * The Project Info links go to this kit's repository and ReadMe
+* The Use this Template button uses the site's font
 
 ## [v2.3.16](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.16)
 ### 12/18/2026
