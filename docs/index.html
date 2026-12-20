@@ -26,8 +26,8 @@
   <!-- Core Theme -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@5/dist/themes/core.min.css" />
 
-  <!-- Core Dark (add-on) -->
-  <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@5/dist/themes/addons/core-dark.min.css" media="(prefers-color-scheme: dark)" /> -->
+  <!-- Core Dark (add-on): light or dark, following each reader's device (comment out the line below for light only) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@5/dist/themes/addons/core-dark.min.css" media="(prefers-color-scheme: dark)" />
 
   <link rel="stylesheet" href="assets/css/theme.css" id="theme-css">
   <link rel="stylesheet" href="assets/css/print.css" media="print">
@@ -127,6 +127,15 @@
           themeLink.remove();
         }
       });
+    }
+
+    // Embedded in an LMS (?embedded=true, or its alias ?standalone=true): light, as most LMSs are, unless the address also has dark-mode=auto
+    // for an LMS with its own dark mode (Core Dark, when it's turned on above, is switched off)
+    if (getURLParameterByName(['standalone', 'embedded']) && window.location.href.toLowerCase().indexOf('dark-mode=auto') === -1) {
+      const embeddedDarkSheet = document.querySelector('link[href*="core-dark"]');
+      if (embeddedDarkSheet) {
+        embeddedDarkSheet.disabled = true;
+      }
     }
 
     // Docsify
