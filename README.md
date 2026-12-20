@@ -61,7 +61,6 @@ A few tips:
 Each variation is built on this kit and is a template of its own – open its demo to see it, or start your own site from its template, as in the Quickstart below:
 
 - **Dark** – a dark theme · [Demo](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-dark/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-dark)
-- **Dark Mode Auto** – light or dark, following the reader's system setting · [Demo](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-dark-mode-auto/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-dark-mode-auto)
 - **Coverpage** – a full-screen cover before the guide · [Demo](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-coverpage/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-coverpage)
 - **Guide with image cards** – a picture on each section card · [Demo](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-guide/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-guide)
 - **Multiple guides** – a Guides page with a card for each guide · [Demo](https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit-multiple-guides/) · [Template](https://github.com/hibbitts-design/demo-docsify-open-publishing-starter-kit-multiple-guides)
