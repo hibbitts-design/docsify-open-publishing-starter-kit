@@ -28,10 +28,10 @@ body .markdown-section {
 }
 */
 
-/* Dark mode colours to match SFU branding visual styling for use with light + dark theme (uncomment to use) */
+/* Dark mode colours to match SFU branding visual styling for use with light + dark theme (uncomment to use; :not(.light-embed) keeps pages embedded in an LMS light) */
 /*
 @media (prefers-color-scheme: dark) {
-:root {
+:root:not(.light-embed) {
     --theme-color: #EA7688;
     --link-color: #EA7688;
     --link-color-hover: var(--link-color);

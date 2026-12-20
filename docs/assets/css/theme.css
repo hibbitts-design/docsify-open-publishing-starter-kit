@@ -421,10 +421,10 @@ body .docsify-pagination-container {
   }
 }
 
-/* Dark mode custom colours for use with Core Dark Theme (uncomment to use, and remove @media statement and matching closing bracket for dark mode only) */
+/* Dark mode custom colours for use with Core Dark Theme (uncomment to use, and remove @media statement and matching closing bracket for dark mode only; :not(.light-embed) keeps pages embedded in an LMS light) */
 /*
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not(.light-embed) {
 
     --theme-color: #1BA1EE !important;
     --link-color: #1BA1EE !important;

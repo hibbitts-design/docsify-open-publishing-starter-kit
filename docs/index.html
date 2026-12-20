@@ -132,6 +132,8 @@
     // Embedded in an LMS (?embedded=true, or its alias ?standalone=true): light, as most LMSs are, unless the address also has dark-mode=auto
     // for an LMS with its own dark mode (Core Dark, when it's turned on above, is switched off)
     if (getURLParameterByName(['standalone', 'embedded']) && window.location.href.toLowerCase().indexOf('dark-mode=auto') === -1) {
+      // Marks the page, so dark colours in theme.css or custom.css (in :root:not(.light-embed)) stay off too
+      document.documentElement.classList.add('light-embed');
       const embeddedDarkSheet = document.querySelector('link[href*="core-dark"]');
       if (embeddedDarkSheet) {
         embeddedDarkSheet.disabled = true;
