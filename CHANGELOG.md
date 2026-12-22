@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.19](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.19)
+### XX/XX/2026
+
+**Bugfix:**
+* With a cover page and no navbar, Get started goes right to the first heading
+
 ## [v2.3.18](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.18)
 ### 12/21/2026
 
