@@ -1,5 +1,11 @@
 # Changelog
 
+## [v2.3.21](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.21)
+### XX/XX/2027
+
+**New:**
+* The Continue reading link can show on a page other than the home page, and remember only some pages (the `page` and `remember` settings)
+
 ## [v2.3.20](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.20)
 ### 12/22/2026
 
