@@ -3,6 +3,12 @@
 ## [v2.3.22](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.22)
 ### XX/XX/2027
 
+**New:**
+* The page Table of Contents highlights the section being read as the page scrolls, while it is beside the page
+
+**Improved:**
+* The page Table of Contents leaves out card titles, and pages with fewer than two headings to list don't show one
+
 **Bugfix:**
 * The page Table of Contents fits very narrow windows, with or without a sidebar
 * The ReadMe gives the right setting to show it on every page (`var ToC = true;`)
