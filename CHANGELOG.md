@@ -1,5 +1,12 @@
 # Changelog
 
+## [v2.3.22](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.22)
+### XX/XX/2027
+
+**Bugfix:**
+* The page Table of Contents fits very narrow windows, with or without a sidebar
+* The ReadMe gives the right setting to show it on every page (`var ToC = true;`)
+
 ## [v2.3.21](https://github.com/hibbitts-design/docsify-open-publishing-starter-kit/releases/tag/v2.3.21)
 ### 12/22/2026
 
