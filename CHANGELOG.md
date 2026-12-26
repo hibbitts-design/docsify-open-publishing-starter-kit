@@ -4,12 +4,13 @@
 ### XX/XX/2027
 
 **New:**
-* The page Table of Contents highlights the section being read as the page scrolls, while it is beside the page
+* The page Table of Contents highlights the section being read as the page scrolls, or the section a link goes straight to, while it is beside the page
 
 **Improved:**
 * The page Table of Contents leaves out card titles, and pages with fewer than two headings to list don't show one
 * The page Table of Contents text is slightly smaller on sites with a sidebar
 * With a sidebar, text starts at the same place on pages with and without a page Table of Contents
+* Links in the page Table of Contents menu on phones are easier to tap, and screen readers announce the Table of Contents by name
 
 **Bugfix:**
 * Text beside the page Table of Contents keeps to its maximum width again on wide screens
