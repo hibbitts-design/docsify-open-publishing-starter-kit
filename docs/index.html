@@ -242,6 +242,26 @@
       // CUSTOM PLUGINS
       // -----------------------------------------------------------------
       plugins: [
+        // A link to a heading that isn't listed in the sidebar (such as with subMaxLevel: 0) leaves the sidebar with no
+        // page highlighted. This highlights the page being read instead.
+        function (hook) {
+          function highlightCurrentPage() {
+            const currentPage = document.querySelector('.sidebar-nav li[aria-current="page"]');
+            const highlighted = document.querySelector('.sidebar-nav li.active');
+            if (!currentPage || currentPage.contains(highlighted)) {
+              return;
+            }
+            if (highlighted) {
+              highlighted.classList.remove('active');
+            }
+            currentPage.classList.add('active');
+          }
+          hook.doneEach(function () {
+            // Docsify sets its own highlight first
+            setTimeout(highlightCurrentPage, 0);
+          });
+        },
+
 
         function (hook, vm) {
 
