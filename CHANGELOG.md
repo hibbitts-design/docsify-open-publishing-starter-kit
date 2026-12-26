@@ -8,8 +8,12 @@
 
 **Improved:**
 * The page Table of Contents leaves out card titles, and pages with fewer than two headings to list don't show one
+* The page Table of Contents text is slightly smaller on sites with a sidebar
+* With a sidebar, text starts at the same place on pages with and without a page Table of Contents
 
 **Bugfix:**
+* Text beside the page Table of Contents keeps to its maximum width again on wide screens
+* The closed 'On this page' menu of the page Table of Contents is skipped when using the keyboard
 * The page Table of Contents fits very narrow windows, with or without a sidebar
 * The ReadMe gives the right setting to show it on every page (`var ToC = true;`)
 
