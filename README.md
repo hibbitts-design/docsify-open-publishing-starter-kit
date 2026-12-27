@@ -170,7 +170,7 @@ Example Docsify page displaying only page content:
 https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/what-is-open-education/a-spectrum-of-openness?embedding=true  
 
 Example Docsify page displaying only page content with a page Table of Contents included:  
-https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/what-is-open-education/a-spectrum-of-openness?embedding=true&toc=true  
+https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/what-is-open-education/creative-commons-licenses?embedding=true&toc=true  
 
 To optionally override the hiding of the navbar when displaying only page content, use the following:
 
@@ -219,7 +219,7 @@ In addition to using URL parameters when embedding Docsify page content into oth
 2. Locate the line `var ToC = false;` and change it to `var ToC = true;`.
 3. Save the `index.html` file and reload site.
 
-Please note a page must have a series of Headings (#, ##, ###) for the Table of Contents to be displayed correctly.
+A page needs at least three headings (`##` or `###`) for the Table of Contents to be displayed. Its title and headings in cards don't count.
 
 ❛❜ Setting the Name of your Docsify Site 
 ---  
