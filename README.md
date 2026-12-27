@@ -158,7 +158,7 @@ Example standard Docsify page:
 https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/  
 
 Example Docsify page displaying only page content (i.e., no sidebar is shown):  
-https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/?embedding=true  
+https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/?embedded=true  
 
 Embedded pages are light, as most LMSs are, even when the site follows each reader's light or dark setting. If your LMS has a dark mode, add `&dark-mode=auto`, such as `?embedded=true&dark-mode=auto`.
 
@@ -167,10 +167,10 @@ To optionally show a page Table of Contents (based on included Headers), use the
 `?embedded=true&toc=true`
 
 Example Docsify page displaying only page content:  
-https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/what-is-open-education/a-spectrum-of-openness?embedding=true  
+https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/what-is-open-education/a-spectrum-of-openness?embedded=true  
 
 Example Docsify page displaying only page content with a page Table of Contents included:  
-https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/what-is-open-education/creative-commons-licenses?embedding=true&toc=true  
+https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/what-is-open-education/creative-commons-licenses?embedded=true&toc=true  
 
 To optionally override the hiding of the navbar when displaying only page content, use the following:
 
@@ -187,10 +187,10 @@ To optionally hide the 'Edit this Page' link, use the following:
 `?embedded=true&hidegitlink=true`
 
 Example Docsify page displaying only page content:  
-https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/what-is-open-education/a-spectrum-of-openness?embedding=true  
+https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/what-is-open-education/a-spectrum-of-openness?embedded=true  
 
 Example Docsify page displaying only page content with the 'Edit this Page' link hidden:  
-https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/what-is-open-education/a-spectrum-of-openness?embedding=true&hidegitlink=true  
+https://hibbitts-design.github.io/demo-docsify-open-publishing-starter-kit/#/what-is-open-education/a-spectrum-of-openness?embedded=true&hidegitlink=true  
 
 To optionally show the footer ('_footer.md' file), use the following:
 
