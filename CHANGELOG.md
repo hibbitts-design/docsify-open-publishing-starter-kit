@@ -11,6 +11,7 @@
 * The page Table of Contents text is slightly smaller on sites with a sidebar
 * With a sidebar, text starts at the same place on pages with and without a page Table of Contents
 * Links in the page Table of Contents menu on phones are easier to tap, and screen readers announce the Table of Contents by name
+* Updated the plugin for Previous/Next links, docsify-pagination, to 2.10.2
 
 **Bugfix:**
 * The Sidebar highlights the current page when a link goes straight to one of its sections
